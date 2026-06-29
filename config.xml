@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="de.tcgscanner.manager" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>TCG Scanner</name>
+    <description>
+        Nostalgischer Manager für europäische Sammelkarten-Werte.
+    </description>
+    <author email="dein-entwicker-kontakt@email.com">
+        TCG Developer
+    </author>
+    <content src="index.html" />
+    <access origin="*" />
+    <preference name="Orientation" value="portrait" />
+    <preference name="Fullscreen" value="false" />
+    <icon src="icon.png" />
+</widget>
+
